@@ -85,8 +85,10 @@ method:   GET</p>
 <pre class="editor-colors lang-text"><div class="line"><span class="text plain"><span class="meta paragraph text"><span>{</span></span></span></div><div class="line"><span class="text plain"><span>&nbsp;&nbsp;</span><span class="meta paragraph text"><span>user:&nbsp;{</span></span></span></div><div class="line"><span class="text plain"><span>&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="meta paragraph text"><span>id,</span></span></span></div><div class="line"><span class="text plain"><span class="meta paragraph text"><span>&nbsp;&nbsp;&nbsp;&nbsp;name,</span></span></span></div><div class="line"><span class="text plain"><span class="meta paragraph text"><span>&nbsp;&nbsp;&nbsp;&nbsp;email,</span></span></span></div><div class="line"><span class="text plain"><span class="meta paragraph text"><span>&nbsp;&nbsp;&nbsp;&nbsp;role,</span></span></span></div><div class="line"><span class="text plain"><span class="meta paragraph text"><span>&nbsp;&nbsp;&nbsp;&nbsp;username,</span></span></span></div><div class="line"><span class="text plain"><span class="meta paragraph text"><span>&nbsp;&nbsp;&nbsp;&nbsp;timezone</span></span></span></div><div class="line"><span class="text plain"><span class="meta paragraph text"><span>&nbsp;&nbsp;&nbsp;&nbsp;}</span></span></span></div><div class="line"><span class="text plain"><span class="meta paragraph text"><span>}</span></span></span></div></pre><p>Similar to the current user endpoint, except it returns only the user whose ID you provided.</p>
 <hr>
 <h4 id="finding-leads">Finding leads</h4>
-<p>endpoint: /leads
-method:   GET
+<p>endpoint: /lead</p>
+<p>method: GET</p>
+
+```
 query: {
   page: Integer,
   search: String,
@@ -98,7 +100,9 @@ query: {
   favorite: Boolean,
   labels: Array<string>,
   me: Boolean,
-}</p>
+}
+```
+
 <p>Query parameters allow you to filter data using specific fields. So, for example, if you want to return only those leads who match a particular search term, you should send a request like:</p>
 <p><code>/leads?search=&quot;Dave&quot;</code></p>
 <p>Similarly, if you want to filter by tags, you send a request like:</p>
