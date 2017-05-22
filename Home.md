@@ -90,8 +90,14 @@ method:   GET
 query: {
   page: Integer,
   search: String,
-  tags: Array,
-  sources: Array
+  tags: Array<string>,
+  sources: Array<string>,
+  assigned_to_id: Number,
+  workflow_id: Number,
+  stage_id: Number,
+  favorite: Boolean,
+  labels: Array<string>,
+  me: Boolean,
 }</p>
 <p>Query parameters allow you to filter data using specific fields. So, for example, if you want to return only those leads who match a particular search term, you should send a request like:</p>
 <p><code>/leads?search=&quot;Dave&quot;</code></p>
