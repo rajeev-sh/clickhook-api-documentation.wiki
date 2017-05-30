@@ -352,8 +352,11 @@ Request:
     state,
     address,
     zip,
-    tags: []
-    custom_fields: {}
+    tags: ['tag-1', 'tag-2']
+    custom_fields: {
+      age: 12,
+      somethingElse: 'More data'
+    }
     }
   }
 ```
