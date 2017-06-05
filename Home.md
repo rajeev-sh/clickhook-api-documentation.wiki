@@ -161,7 +161,7 @@ query: {
   assigned_to_id: Number,
   workflow_id: Number,
   stage_id: Number,
-  favorite: Boolean,
+  favorited: Boolean,
   labels: Array<string>,
   me: Boolean,
 }
